@@ -7,7 +7,7 @@ git clone git@github.com:Oneflow-Inc/one-codegeex.git
 cd one-codegeex
 pip install -e . 
 ```
-
+OneFlow 只需要安装 nightly 版本即可。
 
 ### 模型权重
 
